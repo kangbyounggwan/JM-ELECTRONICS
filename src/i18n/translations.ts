@@ -6,6 +6,7 @@ export const translations = {
       services: '서비스',
       products: '생산품',
       history: '연혁',
+      downloads: '다운로드',
       contact: '문의하기',
     },
     // Home
@@ -267,6 +268,7 @@ export const translations = {
       services: 'Services',
       products: 'Products',
       history: 'History',
+      downloads: 'Downloads',
       contact: 'Contact',
     },
     // Home

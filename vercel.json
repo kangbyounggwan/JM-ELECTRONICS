@@ -1,12 +1,24 @@
 {
   "rewrites": [
+    { "source": "/downloads", "destination": "/downloads.html" },
+    { "source": "/download", "destination": "/downloads.html" },
+    { "source": "/downloads/manage", "destination": "/downloads.html" },
     {
       "source": "/favicon.ico",
       "destination": "/logo.png"
     },
     {
-      "source": "/((?!assets|sitemap.xml|robots.txt|logo.png|favicon.svg|certs|partners|icons.svg).*)",
+      "source": "/((?!api/|assets|downloads.html|sitemap.xml|robots.txt|logo.png|favicon.svg|certs|partners|icons.svg).*)",
       "destination": "/index.html"
     }
-  ]
+  ],
+  "headers": [
+    {
+      "source": "/downloads/manage",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
+  ],
+  "functions": {
+    "api/releases.js": { "maxDuration": 10 }
+  }
 }

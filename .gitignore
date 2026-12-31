@@ -11,6 +11,14 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*
+!.env.example
+.vercel
+*.exe
+*.blockmap
+*.xlsx
+.jm-downloads/
 
 # Editor directories and files
 .vscode/*

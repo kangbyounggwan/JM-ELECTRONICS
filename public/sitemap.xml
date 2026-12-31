@@ -52,6 +52,14 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- Downloads -->
+  <url>
+    <loc>https://www.jmelectronics.kr/downloads</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Contact -->
   <url>
     <loc>https://www.jmelectronics.kr/contact</loc>

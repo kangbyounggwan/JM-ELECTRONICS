@@ -16,6 +16,7 @@ export default function Footer() {
             <Link to="/services" className="hover:text-white">{t.nav.services}</Link>
             <Link to="/products" className="hover:text-white">{t.nav.products}</Link>
             <Link to="/history" className="hover:text-white">{t.nav.history}</Link>
+            <Link to="/downloads" className="hover:text-white">{t.nav.downloads}</Link>
             <Link to="/contact" className="hover:text-white">{t.nav.contact}</Link>
           </nav>
         </div>
@@ -23,7 +24,7 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray">
             <p>
               {t.home.address} : {t.home.addressFull}
-              　{t.footer.tel}: 031-493-5548　{t.footer.fax}: 031-493-5541
+              {'\u3000'}{t.footer.tel}: 031-493-5548{'\u3000'}{t.footer.fax}: 031-493-5541
             </p>
             <p>{t.home.copyright}</p>
           </div>

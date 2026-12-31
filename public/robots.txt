@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://www.jmelectronics.co.kr/sitemap.xml
+Sitemap: https://www.jmelectronics.kr/sitemap.xml
 
 # Disallow admin or private paths (if any)
 Disallow: /api/
